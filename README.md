@@ -27,6 +27,16 @@ How I work:
 
 ## Selected Product & System Case Studies
 
+<a href="https://phucdatphan.github.io/works.html">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-map-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/portfolio-map-light.svg" />
+    <img src="./assets/portfolio-map-light.svg" width="100%" alt="Selected Works — DineSync, Enterprise HIS UX, and E-Wallet Lifecycle" />
+  </picture>
+</a>
+
+<br />
+
 | Track | Work | Focus Area | Scope & Highlights |
 | :--- | :--- | :--- | :--- |
 | **0→1 Consumer** | [**`dinesync`**](https://github.com/phucdatphan/dinesync) · [Case Study](https://phucdatphan.github.io/dossier.html?id=dinesync) | Consumer Product & UX | Zero-login group dining web room: 60s Veto-First picker, tap-to-claim table bill with 0 VND drift `BigInt` rounding, and pre-filled VietQR settlement. |
