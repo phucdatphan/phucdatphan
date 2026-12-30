@@ -5,8 +5,8 @@
 
   <!-- Header row -->
   <text x="29" y="34" fill="#A3998B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.7">SELECTED WORKS · FROM 0→1 CONSUMER UX TO FINTECH SYSTEMS</text>
-  <rect x="723" y="19" width="162" height="21" rx="10.5" fill="#211E1A" stroke="#51493F" stroke-width="1"/>
-  <text x="804" y="33" text-anchor="middle" fill="#A3998B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600">03 TRACKS · 05 WORKS</text>
+  <rect x="755" y="19" width="130" height="21" rx="10.5" fill="#211E1A" stroke="#51493F" stroke-width="1"/>
+  <text x="820" y="33" text-anchor="middle" fill="#A3998B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600">02 · 05 WORKS</text>
   <line x1="29" y1="49" x2="885" y2="49" stroke="#36312A" stroke-width="1"/>
 
   <!-- Card 1: DineSync -->

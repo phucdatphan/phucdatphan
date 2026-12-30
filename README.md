@@ -2,7 +2,7 @@
 
 > Product Owner · Digital Products & FinTech Systems  
 > University of Economics Ho Chi Minh City (UEH) — Bachelor of Innovation and Technology · High Distinction  
-> Portfolio: https://phucdatphan.github.io | LinkedIn: https://linkedin.com/in/phucdatphan | Email: [phucdat.work@gmail.com](mailto:phucdat.work@gmail.com)
+> Portfolio: [phucdatphan.github.io](https://phucdatphan.github.io) | LinkedIn: [in/phucdatphan](https://linkedin.com/in/phucdatphan) | Email: [phucdat.work@gmail.com](mailto:phucdat.work@gmail.com)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-phucdatphan.github.io-7C3AED?style=flat-square&logo=githubpages&logoColor=white)](https://phucdatphan.github.io)
 [![UEH](https://img.shields.io/badge/UEH-Innovation_%26_Technology-0077C8?style=flat-square)](https://uii.ueh.edu.vn)
@@ -18,14 +18,17 @@ I'm Dat — a **High Distinction** graduate in Innovation and Technology from **
 
 To me, great products start with understanding users well, clear decision-making, and continuous learning through real-world delivery. Explore my bilingual portfolio at **[phucdatphan.github.io](https://phucdatphan.github.io)** — covering [my product approach](https://phucdatphan.github.io/practice.html), [selected case studies](https://phucdatphan.github.io/works.html), [writing](https://phucdatphan.github.io/notes.html), and [everyday toolkit](https://phucdatphan.github.io/stack.html).
 
-How I work:
-- **Problem Discovery & Scoping:** Framing real user friction through 5 Whys, As-Is/To-Be workflow mapping, and pragmatic MVP scoping before building features.
-- **Backlog, UX & Technical Alignment:** Turning priorities into clear PRDs, interactive Figma flows, explicit state rules, and testable `Given–When–Then` acceptance criteria that Design, Engineering, and QA ship confidently.
-- **Post-Launch Analytics & Iteration:** Applying `SQL` (`CTEs`, `Window Functions`) and `Python` diagnostics to analyze funnel drop-offs, audit multi-party reconciliation, and feed real evidence back into the next sprint.
+<a href="https://phucdatphan.github.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-now-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-now-light.svg" />
+    <img src="./assets/profile-now-light.svg" width="100%" alt="Now — Current Focus across 4 tracks" />
+  </picture>
+</a>
 
 ---
 
-## Selected Product & System Case Studies
+## Selected Works & Case Studies
 
 <a href="https://phucdatphan.github.io/works.html">
   <picture>
@@ -37,27 +40,16 @@ How I work:
 
 <br />
 
-| Track | Work | Focus Area | Scope & Highlights |
-| :--- | :--- | :--- | :--- |
-| **0→1 Consumer** | [**`dinesync`**](https://github.com/phucdatphan/dinesync) · [Case Study](https://phucdatphan.github.io/dossier.html?id=dinesync) | Consumer Product & UX | Zero-login group dining web room: 60s Veto-First picker, tap-to-claim table bill with 0 VND drift `BigInt` rounding, and pre-filled VietQR settlement. |
-| **Enterprise UX** | [**Enterprise HIS Field Note**](https://phucdatphan.github.io/dossier.html?id=his-rollback) | Workflow & Go-Live UX | Anonymized note documenting the 4-department reverse medication-return sequence (BHYT → Finance → Pharmacy → Doctor) and plain-language UI suggestions *(observation & suggestion only, no code built)*. |
-
-### End-to-End E-Wallet Payment Lifecycle
-
-<div align="center">
-  <img src="./assets/ewallet-metrics.svg" width="100%" alt="End-to-End E-Wallet Payment System Overview" />
-</div>
-
-<br />
-
-| Stage | Repository | Focus Area | Product & System Scope |
-| :--- | :--- | :--- | :--- |
-| **Stage I** | [**`e-wallet-payment-simulator`**](https://github.com/phucdatphan/e-wallet-payment-simulator) · [Case Study](https://phucdatphan.github.io/dossier.html?id=stage-1) | Core Rules & Sandbox | Dual Merchant & Gateway Node.js sandbox, BRD/SRS spec, Order Lifecycle State Machine (`DRAFT → PENDING → SUCCESS / FAILED / EXPIRED`), canonical `HMAC-SHA256` verification, `Idempotency` guards, and inventory reservation holds. |
-| **Stage II** | [**`e-wallet-checkout-ux-uat`**](https://github.com/phucdatphan/e-wallet-checkout-ux-uat) · [Case Study](https://phucdatphan.github.io/dossier.html?id=stage-2) | Checkout UX & UAT Suite | Interactive Figma checkout wireframes, Agile User Stories with Gherkin (`Given–When–Then`) Acceptance Criteria, active status-polling fallback (`/pay/query`), end-to-end UAT test matrix, and automated Postman API collection. |
-| **Stage III** | [**`e-wallet-post-launch-analytics`**](https://github.com/phucdatphan/e-wallet-post-launch-analytics) · [Case Study](https://phucdatphan.github.io/dossier.html?id=stage-3) | Funnel, Recon & Fraud BI | Relational SQL (`CTEs`, `Window Functions`) & Python warehouse modeling checkout conversion funnels, multi-party bank settlement reconciliation (`AMOUNT_MISMATCH`, `MISSING_IPN`), and real-world card payment anomaly rules. |
+| Track | Work | Highlights |
+| :--- | :--- | :--- |
+| **0→1 Consumer** | [**`dinesync`**](https://github.com/phucdatphan/dinesync) · [Case Study](https://phucdatphan.github.io/dossier.html?id=dinesync) | Zero-login group dining web room: 60s Veto-First picker, tap-to-claim table bill with 0 VND drift `BigInt` rounding, and pre-filled VietQR settlement. |
+| **Enterprise UX** | [**Enterprise HIS Field Note**](https://phucdatphan.github.io/dossier.html?id=his-rollback) | Anonymized note documenting the 4-department reverse medication-return sequence (BHYT → Finance → Pharmacy → Doctor) and plain-language UI suggestions *(observation & suggestion only, no code built)*. |
+| **FinTech · Stage I** | [**`e-wallet-payment-simulator`**](https://github.com/phucdatphan/e-wallet-payment-simulator) · [Case Study](https://phucdatphan.github.io/dossier.html?id=stage-1) | Dual Merchant & Gateway Node.js sandbox, BRD/SRS spec, Order Lifecycle State Machine (`DRAFT → PENDING → SUCCESS / FAILED / EXPIRED`), canonical `HMAC-SHA256`, async `IPN` webhooks, and `Idempotency` guards. |
+| **FinTech · Stage II** | [**`e-wallet-checkout-ux-uat`**](https://github.com/phucdatphan/e-wallet-checkout-ux-uat) · [Case Study](https://phucdatphan.github.io/dossier.html?id=stage-2) | Interactive Figma checkout flows, Agile user stories (`Given–When–Then`), active status-polling fallback (`/pay/query`), UAT test matrix, and automated Postman API collection. |
+| **FinTech · Stage III** | [**`e-wallet-post-launch-analytics`**](https://github.com/phucdatphan/e-wallet-post-launch-analytics) · [Case Study](https://phucdatphan.github.io/dossier.html?id=stage-3) | Relational `SQL` (`CTEs`, `Window Functions`) & `Python` diagnostics modeling checkout funnels, 3-way bank settlement reconciliation (`AMOUNT_MISMATCH`, `MISSING_IPN`), and card payment anomaly rules. |
 
 <details>
-<summary><strong>Expand System Dataflow &amp; Closed-Loop Iteration (Mermaid Diagram)</strong></summary>
+<summary><strong>Expand E-Wallet Closed-Loop Architecture (Mermaid Diagram)</strong></summary>
 <br />
 
 ```mermaid
@@ -65,11 +57,11 @@ flowchart LR
     subgraph S1["Stage I: Core Rules & Sandbox"]
         M["Merchant Service<br/>Inventory Hold + Idempotency"] <-->|"Canonical HMAC-SHA256<br/>Async IPN Webhook"| G["Payment Gateway Core<br/>MoMo / ZaloPay Standard"]
     end
-    subgraph S2["Stage II: UX & UAT"]
+    subgraph S2["Stage II: Checkout UX & UAT"]
         UX["Figma Checkout Flows + Agile Stories"] --> UAT["End-to-End UAT Matrix & Postman<br/>Active Status Polling (/pay/query)"]
     end
-    subgraph S3["Stage III: Settlement Recon & Fraud BI"]
-        SQL["SQL CTEs & Window Functions<br/>Funnel & Multi-Party Reconciliation"] --> FRAUD["Real-World Anomaly EDA<br/>Card-Testing & Off-Peak Risk Rules"]
+    subgraph S3["Stage III: SQL Recon & Anomaly BI"]
+        SQL["SQL CTEs & Window Functions<br/>Funnel & 3-Way Reconciliation"] --> FRAUD["Payment Anomaly EDA<br/>Card-Testing & Off-Peak Rules"]
     end
     S1 --> S2 --> S3
     S3 -.->|"Deep-Link Checkout UX &<br/>Risk Rule Backlog"| S1
@@ -92,10 +84,16 @@ Browse the full archive at **[phucdatphan.github.io/notes.html](https://phucdatp
 
 ---
 
-## Product Toolkit & Technical Stack
+## Practice & Toolkit
 
-| Domain | Methods, Languages & Tooling |
-| :--- | :--- |
-| **Product & Delivery** | ![Product Discovery](https://img.shields.io/badge/Product_Discovery-15803D?style=flat-square) ![PRD/SRS](https://img.shields.io/badge/PRD_%2F_SRS-0F766E?style=flat-square) ![BABOK](https://img.shields.io/badge/BABOK-4338CA?style=flat-square) ![Gherkin](https://img.shields.io/badge/Gherkin_AC-00A818?style=flat-square&logo=cucumber&logoColor=white) ![Mermaid](https://img.shields.io/badge/Mermaid.js-E11D48?style=flat-square&logo=mermaid&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-D9480F?style=flat-square&logo=figma&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-2563EB?style=flat-square&logo=jira&logoColor=white) ![Airtable](https://img.shields.io/badge/Airtable-0284C7?style=flat-square&logo=airtable&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-475569?style=flat-square&logo=notion&logoColor=white) |
-| **Data & Backend** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-7E22CE?style=flat-square&logo=pandas&logoColor=white) ![SQL](https://img.shields.io/badge/SQL_%28CTE_%26_Window%29-0284C7?style=flat-square&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-0E7490?style=flat-square&logo=sqlite&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-1D4ED8?style=flat-square&logo=cplusplus&logoColor=white) |
-| **API Verification & Dev** | ![Postman](https://img.shields.io/badge/Postman-E04F16?style=flat-square&logo=postman&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-4B5563?style=flat-square&logo=github&logoColor=white) ![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) |
+<a href="https://phucdatphan.github.io/stack.html">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-toolkit-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-toolkit-light.svg" />
+    <img src="./assets/profile-toolkit-light.svg" width="100%" alt="Practice and Toolkit — Discovery, Data, UX and Tech Fluency" />
+  </picture>
+</a>
+
+<br />
+
+Always open to connecting on **digital products, UX, FinTech payments, and B2B2C platforms** in Vietnam — reach me via **[phucdat.work@gmail.com](mailto:phucdat.work@gmail.com)**, **[LinkedIn](https://linkedin.com/in/phucdatphan)**, or **[phucdatphan.github.io](https://phucdatphan.github.io)**.
